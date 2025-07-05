@@ -13,6 +13,15 @@ load_dotenv()
 client = MongoClient(os.getenv("MONGO_URI"))
 db = client[os.getenv("DB_NAME")]
 collection = db[os.getenv("COLLECTION_NAME")]
+class SensorData(BaseModel):
+    device: int = 1
+    suhu: float = 0
+    kelembapan: float = 0
+    ph: float = 0
+    nitrogen: int = 0
+    kalium: int = 0
+    fosfor: int = 0
+    konduktivitas: int = 0
 collection2 = db["soilsensor2"]
 
 app = FastAPI()
