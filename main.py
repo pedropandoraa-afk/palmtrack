@@ -46,13 +46,13 @@ def send_telegram_alert(param, value, message):
         pass  # Optional: log error
 
 class SensorData(BaseModel):
-    suhu: float
-    kelembapan: float
-    ph: float
-    nitrogen: int
-    kalium: int
-    fosfor: int
-    konduktivitas: int
+    suhu: float = 0
+    kelembapan: float = 0
+    ph: float = 0
+    nitrogen: int = 0
+    kalium: int = 0
+    fosfor: int = 0
+    konduktivitas: int = 0
 
 app = FastAPI()
 
